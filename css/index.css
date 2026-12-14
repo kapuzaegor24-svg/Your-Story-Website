@@ -1,6 +1,4 @@
-div {
-  display: inline-block;
-}
+ 
 
 html {
     font-size: 15px;
@@ -39,7 +37,46 @@ nav p {
 }
 
 .dog-story {
-  display: inline-flex;
+  display: flex;
   text-align: center;
   justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+ }
+
+ .dog-story p {
+  flex-basis: 1300px;
+  flex-shrink: 1;
+  flex-grow: 1;
+ }
+
+ .temperature-story {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+ }
+
+ .temperature-story p {
+  flex-basis: 1300px;
+  flex-shrink: 1;
+  flex-grow: 1;
+ }
+
+ footer {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-direction: row;
+ }
+
+ footer p {
+  flex-basis: 100px;
+  flex-grow: 1;
+  flex-shrink: 1;
  }
